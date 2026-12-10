@@ -215,8 +215,7 @@ The long-term objective is to connect crop selection, disease identification, en
 ## Project Demo
 
 Watch AIMS in action:
-
-https://github.com/mMohammed2/Agricultural-Intelligence-and-Management-System/blob/main/videos/AIMS demo.mp4
+[https://github.com/mMohammed2/Agricultural-Intelligence-and-Management-System/blob/main/videos/AIMS demo.mp4](https://github.com/mMohammed2/Agricultural-Intelligence-and-Management-System/blob/main/AIMS%20demo.mp4)
 
 ---
 
