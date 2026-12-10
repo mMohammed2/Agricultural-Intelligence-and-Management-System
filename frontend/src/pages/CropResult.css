@@ -1,0 +1,262 @@
+
+.crop-result-card {
+  margin-top: 30px;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e3ebdf;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(35, 75, 40, 0.07);
+  animation: cropFade 0.4s ease;
+}
+
+@keyframes cropFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.crop-result-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.crop-result-tag {
+  color: #39834b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.crop-result-body {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 25px;
+}
+
+.crop-icon-container {
+  width: 190px;
+  height: 180px;
+  flex-shrink: 0;
+  border-radius: 20px;
+  background: color-mix(
+    in srgb,
+    var(--crop-color) 12%,
+    white
+  );
+  color: var(--crop-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.crop-icon-container:hover {
+  transform: scale(1.06);
+}
+
+.crop-result-details {
+  flex: 1;
+}
+
+.crop-category {
+  display: inline-block;
+  color: #39834b;
+  background: #edf6eb;
+  padding: 6px 13px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.crop-result-details h2 {
+  color: #245d35;
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.crop-result-details p {
+  color: #788477;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.crop-confidence {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 18px;
+  padding: 12px 15px;
+  background: #f2f8ef;
+  border-radius: 10px;
+}
+
+.crop-confidence span {
+  color: #779078;
+  font-size: 12px;
+}
+
+.crop-confidence strong {
+  color: #39834b;
+  font-size: 14px;
+}
+
+.crop-result-footer {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border-top: 1px solid #edf1eb;
+  padding-top: 17px;
+  margin-top: 25px;
+  color: #829080;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .crop-result-body {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .crop-icon-container {
+    width: 100%;
+    height: 170px;
+  }
+
+  .crop-result-details h2 {
+    font-size: 27px;
+  }
+}
+
+
+/* Farm Tracking Form */
+
+.farm-tracking-form {
+  margin-top: 25px;
+  padding: 25px;
+  border-top: 1px solid #e5e7eb;
+  background: #f9fbf9;
+  border-radius: 14px;
+}
+
+.farm-tracking-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+.farm-tracking-icon {
+  width: 48px;
+  height: 48px;
+  background: #e5f3e8;
+  color: #39834b;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.farm-tracking-heading h3 {
+  margin: 0 0 5px;
+  color: #243b2b;
+  font-size: 19px;
+}
+
+.farm-tracking-heading p {
+  margin: 0;
+  color: #718078;
+  font-size: 13px;
+}
+
+.farm-form-field {
+  margin-bottom: 20px;
+}
+
+.farm-form-field label {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #34483a;
+}
+
+.farm-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  min-height: 52px;
+  background: white;
+  border: 1px solid #dce5dd;
+  border-radius: 9px;
+  color: #39834b;
+}
+
+.farm-input-wrapper:focus-within {
+  border-color: #39834b;
+  box-shadow: 0 0 0 3px rgba(57, 131, 75, 0.1);
+}
+
+.farm-input-wrapper input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #26382b;
+  font-size: 14px;
+}
+
+.farm-input-wrapper select {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #39834b;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.farm-tracking-button {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #39834b;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.farm-tracking-button:hover {
+  background: #286b3a;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  .farm-tracking-form {
+    padding: 18px;
+  }
+
+  .farm-tracking-heading h3 {
+    font-size: 17px;
+  }
+
+  .farm-input-wrapper {
+    gap: 8px;
+    padding: 0 10px;
+  }
+}
