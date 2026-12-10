@@ -70,13 +70,6 @@ The backend follows a microservices architecture using Spring Boot.
 
 ---
 
-## Project Demo
-
-Watch AIMS in action:
-
-https://github.com/USERNAME/REPOSITORY/blob/main/videos/AIMS-Demo.mp4
-
----
 ## Upcoming Features – Future Development
 
 AIMS is designed to evolve into a more comprehensive agricultural management platform.
@@ -216,6 +209,13 @@ The long-term objective is to connect crop selection, disease identification, en
 **Domain:** Artificial Intelligence | Smart Agriculture | Machine Learning | Distributed Systems
 
 **Architecture:** React + Spring Boot Microservices + PyTorch ML Service
+
+---
+
+## Project Demo
+
+Watch AIMS in action:
+[https://github.com/mMohammed2/Agricultural-Intelligence-and-Management-System/blob/main/videos/AIMS demo.mp4](https://github.com/mMohammed2/Agricultural-Intelligence-and-Management-System/blob/main/AIMS%20demo.mp4)
 
 ---
 
