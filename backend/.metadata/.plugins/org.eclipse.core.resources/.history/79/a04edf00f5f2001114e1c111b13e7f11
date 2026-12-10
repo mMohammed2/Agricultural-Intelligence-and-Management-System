@@ -1,0 +1,13 @@
+server.port=8081
+
+spring.application.name=user-service
+
+spring.datasource.driver-class-name=${DB_DRIVER}
+spring.datasource.url=${DB_URL}
+spring.datasource.username=${DB_USERNAME}
+spring.datasource.password=${DB_PASSWORD}
+jwt.secret=${JWT_Secret}
+jwt.expiration=86400000
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect

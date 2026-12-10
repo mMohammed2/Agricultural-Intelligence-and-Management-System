@@ -1,0 +1,5 @@
+package com.mincorp.api.filter;
+
+public class JwtFiler {
+
+}

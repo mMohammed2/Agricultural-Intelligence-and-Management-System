@@ -1,0 +1,74 @@
+package com.mincorp.api.configuration;
+
+import java.util.List;
+
+import org.springframework.cloud.gateway.route.RouteLocator;
+import org.springframework.cloud.gateway.route.builder.RouteLocatorBuilder;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+
+import org.springframework.web.cors.CorsConfiguration;
+import org.springframework.web.cors.reactive.CorsConfigurationSource;
+import org.springframework.web.cors.reactive.UrlBasedCorsConfigurationSource;
+
+@Configuration
+public class ApiConfiguration {
+
+    // CORS Configuration
+    @Bean
+    CorsConfigurationSource configurationSource() {
+
+        CorsConfiguration corsConfiguration =
+                new CorsConfiguration();
+
+        corsConfiguration.addAllowedOrigin(
+                "http://localhost:3000"
+        );
+
+        corsConfiguration.setAllowedMethods(
+                List.of(
+                    "GET",
+                    "POST",
+                    "PUT",
+                    "PATCH",
+                    "DELETE",
+                    "OPTIONS"
+                )
+        );
+
+        corsConfiguration.setAllowedHeaders(
+                List.of("*")
+        );
+
+        corsConfiguration.setAllowCredentials(false);
+
+        UrlBasedCorsConfigurationSource source =
+                new UrlBasedCorsConfigurationSource();
+
+        source.registerCorsConfiguration(
+                "/**",
+                corsConfiguration
+        );
+
+        return source;
+    }
+
+    // Gateway Routes
+    @Bean
+    RouteLocator gatewayRoutes(RouteLocatorBuilder builder) {
+
+        return builder.routes()
+
+            .route("user-service",
+                r -> r.path("/api/user/**")
+                    .uri("lb://USER-SERVICE")
+            )
+
+            .route("prediction-service",
+                r -> r.path("/api/predict/**")
+                    .uri("http://localhost:8082")
+            )
+
+            .build();
+    }
+}

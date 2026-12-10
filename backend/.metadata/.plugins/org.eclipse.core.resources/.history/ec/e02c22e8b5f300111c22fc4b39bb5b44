@@ -1,0 +1,5 @@
+package com.mincorp.api.service;
+
+public class JwtService {
+
+}

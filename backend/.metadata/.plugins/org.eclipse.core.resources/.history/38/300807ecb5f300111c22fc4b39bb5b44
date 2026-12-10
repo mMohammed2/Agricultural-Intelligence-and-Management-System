@@ -1,0 +1,3 @@
+<Link to="/crop-recommendation" className="sidebar-link">
+          <PlantPot /> Crop Recommendation
+        </Link>
